@@ -15,7 +15,7 @@ We use this as a catch-all for simple scripts that help with repeating tasks. Ma
 ## Technologies Used
 
 - [**Uv.**][uv] A Python project manager. This is the only tool you should need to install directly, it will set up all the others.
-- **Python >=3.14.** A programming language common in scripting.
+- **Python >=3.15.** A programming language common in scripting.
 - [**GitHub Actions.**][github-actions] A script-running service that runs scheduled
   tasks for us in the cloud.
 
